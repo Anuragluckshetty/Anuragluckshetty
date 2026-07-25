@@ -14,12 +14,12 @@
 </h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/anurag-luckshetty/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/anurag-luckshetty-803a57311"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:anurag@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center">
-  <a href="https://anuragfolio.dev/">
+  <a href="https://anuragluckshetty.vercel.app/">
     <img src="https://img.shields.io/badge/⚡_VISIT_MY_PORTFOLIO-00D9FF?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=0088CC" alt="Portfolio" />
   </a>
 </p>
