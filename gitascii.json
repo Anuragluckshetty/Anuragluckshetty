@@ -11532,7 +11532,21 @@
         "width": 504,
         "height": 280
       },
-      "config": {},
+      "config": {
+        "showCompany": true,
+        "animationType": "typewriter",
+        "animationPreviewKey": 4,
+        "showHighlights": false,
+        "showOrgs": false,
+        "showEmail": false,
+        "showGists": false,
+        "showWebsite": true,
+        "showGithub": true,
+        "customCompany": "",
+        "customWebsite": "https://anuragluckshetty.vercel.app/",
+        "customEmail": "anuragluckshetty08@gmail.com",
+        "customOrgs": ""
+      },
       "locked": false,
       "visible": true,
       "zIndex": 3,
@@ -11560,7 +11574,7 @@
       "name": "Footer Widget",
       "position": {
         "x": 0,
-        "y": 578
+        "y": 968
       },
       "size": {
         "width": 800,
@@ -11587,12 +11601,16 @@
         "selectedTechs": [
           "js",
           "ts",
-          "html",
-          "css",
-          "py",
-          "rust",
-          "go",
-          "cpp"
+          "react",
+          "nextjs",
+          "nodejs",
+          "tailwind",
+          "postgres",
+          "docker",
+          "git",
+          "java",
+          "mysql",
+          "figma"
         ],
         "theme": "dark",
         "perLine": 4
@@ -11601,6 +11619,42 @@
       "visible": true,
       "zIndex": 6,
       "instanceId": "widget_1787765159353_5"
+    },
+    {
+      "instanceId": "widget_1787765655261",
+      "widgetId": "godprofile-neural",
+      "name": "Godprofile-neural Widget",
+      "position": {
+        "x": 0,
+        "y": 578
+      },
+      "size": {
+        "width": 800,
+        "height": 320
+      },
+      "config": {
+        "accentColor": "#b6a891"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 8
+    },
+    {
+      "instanceId": "widget_1787766070293",
+      "widgetId": "views-counter",
+      "name": "Views-counter Widget",
+      "position": {
+        "x": 304,
+        "y": 864
+      },
+      "size": {
+        "width": 200,
+        "height": 96
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 9
     }
   ],
   "globalStyles": {
@@ -11612,7 +11666,8 @@
     "borderRadius": 0,
     "padding": 24,
     "themeMode": "dark",
-    "templateStyle": "native"
+    "templateStyle": "native",
+    "transparentBackground": false
   },
   "templateId": "terminal",
   "profileSlug": "default"
