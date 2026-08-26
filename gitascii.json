@@ -11651,7 +11651,11 @@
         "width": 200,
         "height": 96
       },
-      "config": {},
+      "config": {
+        "customTitle": "",
+        "label": "PROFILE VIEWS",
+        "baseVal": 800
+      },
       "locked": false,
       "visible": true,
       "zIndex": 9
